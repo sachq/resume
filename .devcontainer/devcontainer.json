@@ -1,0 +1,29 @@
+{
+  "image": "ghcr.io/typst/typst:0.14.2",
+  "name": "Typst",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "myriad-dreamin.tinymist",
+        "shardulm94.trailing-spaces",
+        "stkb.rewrap",
+        "tomoki1207.pdf"
+      ],
+      "settings": {
+        "files.eol": "\n",
+        "editor.formatOnSave": true,
+        "[typst]": {
+          "editor.formatOnSave": true
+        },
+        "tinymist.formatterMode": "typstyle",
+        "tinymist.fontPaths": [
+          "--font-path",
+          "./fonts"
+        ],
+        "files.associations": {
+          "*.typ": "typst"
+        }
+      }
+    }
+  }
+}
