@@ -27,7 +27,7 @@
 
 #let sidebar-heading(title) = {
   v(0.35em)
-  text(weight: "bold", size: 11pt, fill: accent, title)
+  text(weight: "bold", size: 12pt, fill: accent, title)
   v(-0.85em)
   line(length: 100%, stroke: 0.5pt + rgb("#888888"))
   v(0.15em)
