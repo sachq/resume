@@ -1,6 +1,7 @@
 {
   "image": "ghcr.io/typst/typst:0.14.2",
   "name": "Typst",
+  "postCreateCommand": "apt-get update && apt-get install -y git && git config --global --add safe.directory /workspaces/resume-2",
   "customizations": {
     "vscode": {
       "extensions": [
